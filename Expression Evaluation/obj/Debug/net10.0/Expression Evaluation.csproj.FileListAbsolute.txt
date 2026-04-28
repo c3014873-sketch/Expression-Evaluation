@@ -1,0 +1,14 @@
+C:\Users\rayan\Documents\Visual Studio\Expression Evaluation\Expression Evaluation\bin\Debug\net10.0\Expression Evaluation.exe
+C:\Users\rayan\Documents\Visual Studio\Expression Evaluation\Expression Evaluation\bin\Debug\net10.0\Expression Evaluation.deps.json
+C:\Users\rayan\Documents\Visual Studio\Expression Evaluation\Expression Evaluation\bin\Debug\net10.0\Expression Evaluation.runtimeconfig.json
+C:\Users\rayan\Documents\Visual Studio\Expression Evaluation\Expression Evaluation\bin\Debug\net10.0\Expression Evaluation.dll
+C:\Users\rayan\Documents\Visual Studio\Expression Evaluation\Expression Evaluation\bin\Debug\net10.0\Expression Evaluation.pdb
+C:\Users\rayan\Documents\Visual Studio\Expression Evaluation\Expression Evaluation\obj\Debug\net10.0\Expression Evaluation.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\rayan\Documents\Visual Studio\Expression Evaluation\Expression Evaluation\obj\Debug\net10.0\Expression Evaluation.AssemblyInfoInputs.cache
+C:\Users\rayan\Documents\Visual Studio\Expression Evaluation\Expression Evaluation\obj\Debug\net10.0\Expression Evaluation.AssemblyInfo.cs
+C:\Users\rayan\Documents\Visual Studio\Expression Evaluation\Expression Evaluation\obj\Debug\net10.0\Expression Evaluation.csproj.CoreCompileInputs.cache
+C:\Users\rayan\Documents\Visual Studio\Expression Evaluation\Expression Evaluation\obj\Debug\net10.0\Expression Evaluation.dll
+C:\Users\rayan\Documents\Visual Studio\Expression Evaluation\Expression Evaluation\obj\Debug\net10.0\refint\Expression Evaluation.dll
+C:\Users\rayan\Documents\Visual Studio\Expression Evaluation\Expression Evaluation\obj\Debug\net10.0\Expression Evaluation.pdb
+C:\Users\rayan\Documents\Visual Studio\Expression Evaluation\Expression Evaluation\obj\Debug\net10.0\Expression Evaluation.genruntimeconfig.cache
+C:\Users\rayan\Documents\Visual Studio\Expression Evaluation\Expression Evaluation\obj\Debug\net10.0\ref\Expression Evaluation.dll
